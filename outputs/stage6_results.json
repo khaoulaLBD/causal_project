@@ -1,0 +1,11 @@
+{
+  "e_value": 1.763,
+  "e_value_ci": 1.033,
+  "gamma_tipping": 1.1,
+  "confounder_tipping": 0.3,
+  "bootstrap_median": 1554.49,
+  "bootstrap_ci_lower": 54.12,
+  "bootstrap_ci_upper": 3049.18,
+  "bootstrap_pct_positive": 0.98,
+  "all_methods_positive": true
+}

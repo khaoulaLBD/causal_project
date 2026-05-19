@@ -1,0 +1,10 @@
+{
+  "did_estimate": 299.4,
+  "did_ci_lower": -1115.71,
+  "did_ci_upper": 1714.51,
+  "did_pvalue": 0.6784,
+  "synth_control_estimate": 2009.74,
+  "parallel_trends_diff": 2589.23,
+  "all_methods_positive": true,
+  "mean_across_methods": 1280.35
+}

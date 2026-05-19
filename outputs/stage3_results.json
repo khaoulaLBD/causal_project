@@ -1,0 +1,17 @@
+{
+  "ate_linear_regression": 1548.24,
+  "ate_propensity_matching": -366.64,
+  "backdoor_set": [
+    "married",
+    "black",
+    "age",
+    "nodegree",
+    "re74",
+    "hispan",
+    "educ",
+    "re75"
+  ],
+  "refute_random_cause": 1545.6,
+  "refute_placebo": 125.52,
+  "refute_subset": 1527.39
+}

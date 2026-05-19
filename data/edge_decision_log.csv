@@ -1,0 +1,29 @@
+Edge,Status,Reason
+age → treat,KEPT,Domain: younger workers enrolled more
+educ → treat,KEPT,Domain: less educated workers targeted
+black → treat,KEPT,Domain: program targeted minority workers
+hispan → treat,KEPT,Domain: program targeted minority workers
+married → treat,KEPT,Domain: married workers less likely to enroll
+nodegree → treat,KEPT,Domain: no-degree workers were primary target
+re74 → treat,KEPT,Domain: low earners enrolled more — selection
+re75 → treat,KEPT,Domain: low earners enrolled more — selection
+treat → re78,KEPT,THE causal effect of interest
+age → re78,KEPT,Domain: age affects career stage and earnings
+educ → re78,KEPT,Domain: education is strongest predictor of earnings
+black → re78,KEPT,Domain: labor market discrimination affects earnings
+hispan → re78,KEPT,Domain: labor market discrimination affects earnings
+married → re78,KEPT,Domain: financial stability from marriage affects earnings
+nodegree → re78,KEPT,Domain: no diploma creates labor market barriers
+re74 → re78,KEPT,Domain: past earnings predict future earnings
+re75 → re78,KEPT,Domain: past earnings predict future earnings
+re74 → re75,KEPT,All 3 agreed: 1974 earnings cause 1975 earnings
+age → re74,KEPT,Domain: work experience with age raises pre-earnings
+educ → re74,KEPT,Domain: education raises pre-program earnings
+nodegree → educ,KEPT,Both algorithms agreed: no degree constrains education
+re78 → re74,REJECTED,Impossible: future cannot cause past
+re78 → re75,REJECTED,Impossible: future cannot cause past
+treat → black,REJECTED,Impossible: training cannot change race
+treat → married,REJECTED,Measured before treatment — direction reversed
+black → hispan,REJECTED,Spurious: race indicators not causally linked
+educ → hispan,REJECTED,Spurious: education does not cause ethnicity
+re74 → nodegree,REJECTED,Wrong direction: degree determined before earnings

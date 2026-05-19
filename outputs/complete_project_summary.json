@@ -1,0 +1,26 @@
+{
+  "primary_ate": 1548.24,
+  "primary_ci": [
+    14,
+    3083
+  ],
+  "primary_pvalue": 0.048,
+  "rct_benchmark": 1600,
+  "error_from_rct_pct": 3.2,
+  "all_estimates": {
+    "linear_regression": 1548.24,
+    "double_ml": 1572.59,
+    "causal_forest": 972.01,
+    "did": 299.4,
+    "synthetic_control": 2009.74
+  },
+  "all_positive": true,
+  "sensitivity": {
+    "e_value": 1.763,
+    "gamma_tipping": 1.1,
+    "confounder_tipping": 0.3,
+    "bootstrap_pct_positive": 0.98
+  },
+  "highest_benefit_cate": 2500,
+  "highest_benefit_group": "Age 36+, pre-earnings ~$0, no degree"
+}

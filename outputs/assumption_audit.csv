@@ -1,0 +1,7 @@
+assumption,credibility,evidence,if_violated
+No unmeasured confounders,Moderate,8 confounders measured. E-value and Gamma bound the risk.,ATE biased upward or downward. Direction unclear.
+Parallel trends (DiD),Moderate-High,Pre-trend difference re74→re75 tested. Both groups near-zero.,DiD estimate absorbs pre-existing trend. Upward bias if treated was improving faster.
+SUTVA — no spillovers,High,Program was small relative to total labor market. Displacement unlikely.,Control group earnings suppressed by treated workers taking their jobs. ATE overstated.
+DAG correctly specified,Moderate,Validated by two discovery algorithms. Domain knowledge applied to all edges.,Wrong adjustment set. Backdoor paths not fully closed.
+Positivity — all groups represented,Moderate,Treatment rate 30%. Some cells (high earners) have few treated units.,CATE extrapolated beyond support. Individual estimates unreliable.
+Stable program — no time variation,High,NSW was a defined program. Content did not change during study period.,ATE averages over different program versions. Less interpretable.

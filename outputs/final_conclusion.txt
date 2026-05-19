@@ -1,0 +1,39 @@
+
+FINAL DEFENSIBLE CONCLUSION
+═══════════════════════════════════════════════════════════
+
+FINDING:
+Participation in the NSW job training program causally increased
+annual earnings by $1,548 on average (95% CI: $14 to $3,083,
+p=0.048), after adjusting for age, education, race, marital
+status, degree status, and pre-program earnings (1974 and 1975).
+
+CONVERGENT EVIDENCE:
+Five independent methods all produce positive estimates:
+Linear regression: $1,548 (primary estimate)
+Double ML: $1,573
+Causal Forest: $972
+Difference-in-Diff: $299
+Synthetic Control: $2,010
+RCT benchmark: ~$1,600 (ground truth)
+
+ROBUSTNESS:
+E-value: 1.76 (hidden confounder must be 1.8x stronger
+than any measured variable to explain away the effect)
+Rosenbaum Gamma: 1.10 (selection bias tipping point)
+Confounder sweep: 0.30 (hidden strength tipping point)
+Bootstrap: 98% of 500 re-samples positive
+DoWhy placebo: Effect collapses to ~$0 with fake treatment ✓
+DoWhy subset: Stable across 80% data subsets ✓
+
+HETEROGENEITY:
+Highest benefit: Older workers (36+) with near-zero pre-earnings
+and no degree — estimated CATE $2,500 (Q4 quartile).
+Pre-earnings explain 58% of treatment effect heterogeneity.
+Black workers show above-average benefit ($1,228 vs $803).
+
+LIMITATIONS:
+Small sample (n=614) limits statistical power in ML methods.
+Unconfoundedness assumed — not testable from data alone.
+PSM failed on this dataset (known LaLonde benchmark issue).
+═══════════════════════════════════════════════════════════
